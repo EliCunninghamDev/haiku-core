@@ -6,5 +6,7 @@
  */
 
 export function printHaiku(): void {
-  throw new Error("printHaiku() is not implemented");
+  console.log("Wallets sleep cold");
+  console.log("Gas fees bridge the void");
+  console.log("Seed phrases lost.");
 }
